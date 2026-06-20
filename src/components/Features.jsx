@@ -36,15 +36,15 @@ const FEATURES = [
     icon: Target,
     title: 'Counter Suggestions',
     description:
-      'Each enemy slot highlights effective counter champions and recommends counter items tailored to your rank, prioritized from items that your selected champion can realistically build against that specific opponent.',
+      'See which champions perform best against each enemy pick, helping you make smarter draft decisions before the game begins.',
     accent: '#EF4444',
     badge: null,
   },
   {
     icon: ShoppingBag,
-    title: 'Smart Item Recommendations',
+    title: 'Champion-Specific Counter Items',
     description:
-      "Contextual counter-item recommendations based on your champion's build path and the full enemy composition.",
+      "Discover counter items your champion can actually build against specific opponents, whether you're facing a difficult lane matchup or trying to shut down a fed enemy carry.",
     accent: '#10B981',
     badge: 'Coming Soon',
   },
@@ -76,18 +76,6 @@ function FeatureCard({ icon: Icon, title, description, accent, badge }) {
 
       <div className="flex items-center gap-2.5 mb-2">
         <h3 className="font-bold text-white text-base">{title}</h3>
-        {badge && (
-          <span
-            className="text-[10px] font-bold px-2 py-0.5 rounded-full"
-            style={{
-              background: badge === 'Live' ? 'rgba(16,185,129,0.15)' : 'rgba(200,148,42,0.12)',
-              color: badge === 'Live' ? '#10B981' : '#C8942A',
-              border: badge === 'Live' ? '1px solid rgba(16,185,129,0.3)' : '1px solid rgba(200,148,42,0.3)',
-            }}
-          >
-            {badge}
-          </span>
-        )}
       </div>
 
       <p className="text-sm text-slate-400 leading-relaxed">{description}</p>

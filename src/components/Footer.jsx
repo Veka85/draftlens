@@ -15,10 +15,13 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 mb-8">
           {/* Logo */}
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg btn-gold flex items-center justify-center text-sm font-black">
-              D
-            </div>
-            <span className="font-bold text-lg text-white">DraftLens</span>
+            <a href="#" className="flex items-center group">
+            <img
+              src="/logo.png"
+              alt="DraftLens"
+              className="h-11 w-auto block"
+            />
+          </a>
           </div>
 
           {/* Nav */}

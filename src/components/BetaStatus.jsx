@@ -86,7 +86,7 @@ export default function BetaStatus() {
                 Features and data accuracy may evolve as the app matures. We appreciate your patience and support.
               </p>
               <a
-                href="#"
+                href="https://github.com/Veka85/draftlens-releses/releases/download/v1.0.0-beta/DraftLens.Setup.1.0.0.exe"
                 className="btn-gold inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl text-base"
               >
                 Download Free Beta
