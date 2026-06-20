@@ -42,7 +42,7 @@ export default function Navbar() {
 
           {/* Desktop CTA */}
           <a
-            href="#download"
+            href="https://github.com/Veka85/draftlens-releses/releases/download/v1.0.0-beta/DraftLens.Setup.1.0.0.exe"
             className="hidden md:inline-flex btn-gold px-5 py-2 rounded-lg text-sm"
           >
             Download Beta
@@ -77,7 +77,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="#download"
+              href="https://github.com/Veka85/draftlens-releses/releases/download/v1.0.0-beta/DraftLens.Setup.1.0.0.exe"
               onClick={() => setOpen(false)}
               className="btn-gold text-center px-5 py-2.5 rounded-lg text-sm mt-2"
             >

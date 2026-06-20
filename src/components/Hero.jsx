@@ -33,7 +33,7 @@ export default function Hero() {
             {/* CTAs */}
             <div id="download" className="flex flex-wrap gap-4">
               <a
-                href="#"
+                href="https://github.com/Veka85/draftlens-releses/releases/download/v1.0.0-beta/DraftLens.Setup.1.0.0.exe"
                 className="btn-gold inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl text-base shadow-lg"
               >
                 <Download size={18} />

@@ -2,7 +2,7 @@ import { Heart, Github } from 'lucide-react'
 
 const NAV_LINKS = [
   { label: 'Features', href: '#features' },
-  { label: 'Beta', href: '#beta' },
+  { label: 'Beta', href: 'https://github.com/Veka85/draftlens-releses/releases/download/v1.0.0-beta/DraftLens.Setup.1.0.0.exe' },
   { label: 'FAQ', href: '#faq' },
   { label: 'Support', href: '#support' },
 ]
